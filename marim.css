@@ -247,3 +247,7 @@ body.marim::after {content:"";position:fixed;inset:0;pointer-events:none;z-index
 .demo-bar button{margin-left:10px;background:transparent;color:#fff;border:1px solid rgba(255,255,255,.7);border-radius:99px;padding:2px 10px;font:inherit;cursor:pointer}
 .demo-bar button:hover{background:#fff;color:#3d2317}
 @media print{.demo-bar{display:none}}
+
+/* contraste do topo nas paginas internas */
+.marim .top .brand,.marim .top .brand *,.marim .top nav a{color:#3b2216 !important;opacity:1 !important}
+.marim .top .top-visit{color:#fff8ec !important}
